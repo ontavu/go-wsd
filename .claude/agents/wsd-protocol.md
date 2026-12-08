@@ -4,6 +4,7 @@ description: Reviews anything that goes on the wire against the published specif
 tools: Read, Grep, Glob, Bash, WebFetch
 disallowedTools: Write, Edit, NotebookEdit
 model: sonnet
+effort: xhigh
 color: blue
 ---
 

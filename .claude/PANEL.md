@@ -96,6 +96,9 @@ drift. The other three stay on `inherit`, because their job is to invent the fai
 than look it up — which datagram panics the parser, which interleaving races, whether a
 design belongs here at all. Prompt caching does not cover subagents, so each reviewer pays
 full price for its own context on every run; that is what the cheaper trio is buying back.
+The three on `sonnet` also set `effort: xhigh`, and the other three set none and take the
+session's level. That spends back part of what the cheaper model saves: it is deliberate,
+and "cheaper" above describes the model, not a run.
 Raise one to `inherit` if it starts missing findings, and say in its file why.
 
 ## Where a known defect goes

@@ -4,6 +4,7 @@ description: Reviews whether README.md, wsd/doc.go and AGENTS.md still say what 
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
 model: sonnet
+effort: xhigh
 color: cyan
 ---
 
