@@ -3,7 +3,8 @@ name: untrusted-input
 description: Reviews how the code treats a datagram from the link — parse-and-drop discipline, nil roots, retention and complexity bounds, which advertised addresses are allowed through, observed sender versus claimed identity, and what reaches a terminal or a log. Use proactively on any diff that parses a payload, adds a field derived from one, prints one, or changes a bound in wsd/discover.go, wsd/parse.go, wsd/listen.go or bin/wsdc/main.go.
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
-model: inherit
+model: opus
+effort: xhigh
 color: red
 ---
 

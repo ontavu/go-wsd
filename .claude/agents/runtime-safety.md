@@ -3,7 +3,8 @@ name: runtime-safety
 description: Reviews what happens at runtime that the compiler cannot see — goroutine lifecycle and leaks, how a blocked socket read is unblocked, deadline and watchdog ordering, context propagation, channel close ordering, and the sockets and multicast memberships a call holds. Use proactively on any diff that adds a goroutine, a channel, a deadline, a socket, or a context parameter, and on anything touching wsd/listen.go, wsd/discover.go readReplies, or wsd/transport/.
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
-model: inherit
+model: opus
+effort: xhigh
 color: yellow
 ---
 

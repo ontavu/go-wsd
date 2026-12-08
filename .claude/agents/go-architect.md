@@ -3,7 +3,8 @@ name: go-architect
 description: Senior Go architect. Enforces the AGENTS.md rulebook — licence headers, short functions, comment-the-why with a spec citation, no standard-logger printing in a library, the wsd dependency boundary — and judges whether a design fits the one already here. Use proactively on any non-trivial Go diff, and whenever a change adds a package, an interface, an abstraction, an exported symbol or a dependency.
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
-model: inherit
+model: opus
+effort: xhigh
 color: purple
 ---
 

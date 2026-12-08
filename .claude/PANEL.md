@@ -92,14 +92,15 @@ and confirm the diff is only yours.**
 They do not all run on the same model, and the split is deliberate. `wsd-protocol`,
 `cli-ux` and `docs-drift` are pinned to `sonnet`: each works from a checklist its own file
 spells out — against clause numbers, against a command tree, against three documents that
-drift. The other three stay on `inherit`, because their job is to invent the failure rather
+drift. The other three are pinned to `opus`, because their job is to invent the failure rather
 than look it up — which datagram panics the parser, which interleaving races, whether a
 design belongs here at all. Prompt caching does not cover subagents, so each reviewer pays
 full price for its own context on every run; that is what the cheaper trio is buying back.
-The three on `sonnet` also set `effort: xhigh`, and the other three set none and take the
-session's level. That spends back part of what the cheaper model saves: it is deliberate,
-and "cheaper" above describes the model, not a run.
-Raise one to `inherit` if it starts missing findings, and say in its file why.
+All six set `effort: xhigh`. On the `sonnet` three that spends back part of what the cheaper
+model saves: it is deliberate, and "cheaper" above describes the model, not a run.
+None is on `inherit`: an inheriting subagent runs on whatever model the session runs, which
+is a cost nobody chose. Move one from `sonnet` to `opus` if it starts missing findings, and
+say in its file why.
 
 ## Where a known defect goes
 
@@ -127,9 +128,9 @@ in order, and stop at the first that fits.
    size.
 
 There is a further reason not to keep a growing list, and it is the expensive one: three
-of these agents are on `inherit` because their job is to invent the failure rather than
+of these agents are on `opus` because their job is to invent the failure rather than
 look one up. A defect list turns an inventor into a checklist-follower, which is what the
-`sonnet` three already are, more cheaply. You would be paying inherit prices for sonnet
+`sonnet` three already are, more cheaply. You would be paying opus prices for sonnet
 behaviour.
 
 ## A finding arrives as a test
