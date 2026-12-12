@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
   pull_request:
+  # Weekly as well, with no change here: a library pushed to rarely still meets
+  # each new release of Go, which "stable" below takes. GitHub disables a
+  # schedule after sixty days without a commit, and says so by email.
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
 
 permissions:
   contents: read
